@@ -13,3 +13,5 @@ h1{font:400 clamp(82px,9.1vw,153px)/.85 Instrument,Georgia,serif;letter-spacing:
 @media(max-width:950px){.stage-details{display:block}.stage-details>span{display:inline-block;margin-top:6px}.start{white-space:normal}.edition-caption{flex-wrap:wrap}}
 @media(max-width:620px){.stage-shelf{grid-template-columns:1fr;gap:14px}.stage-details{display:flex;padding:13px}.stage-details>span{max-width:38%;text-align:right}.stage-art{aspect-ratio:2.55}.stage-details p,.stages-head p{font-size:.84rem}.stages-head{align-items:flex-end}.stages-head p{max-width:59%;text-align:right}.live-stages{padding:15px 0}.mast nav{gap:6px}.mast nav button{gap:5px}.mast .shell{gap:6px}.headline p br{display:initial}.desk .tabs button{overflow-wrap:anywhere}.desk .tabs small{hyphens:auto}.mast .ns-language{max-width:78px}}
 @media(max-width:390px){.mast .shell{width:calc(100% - 16px)}.mast .brand{gap:4px;font-size:1.13rem}.mast .brand img{width:24px;height:24px}.mast nav button{font-size:.79rem}.mast .shelf-icon{display:none}}
+
+footer.shell{flex-wrap:wrap;row-gap:12px}footer.shell a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}

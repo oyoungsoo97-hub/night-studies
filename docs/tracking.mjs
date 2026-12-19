@@ -15,9 +15,17 @@ function check(signal) {
 async function model(name) {
   if (!bytes.has(name)) {
     bytes.set(name,(async () => {
-      const response = await fetch(new URL(name+'.task',assets));
-      if (!response.ok) throw Error('MODEL_LOAD');
-      const buffer = await response.arrayBuffer();
+      const loader=new AbortController();
+      const deadline=setTimeout(()=>loader.abort(),45000);
+      let buffer;
+      try {
+        const response=await fetch(new URL(name+'.task',assets),{signal:loader.signal});
+        if (!response.ok) throw Error('MODEL_LOAD');
+        buffer=await response.arrayBuffer();
+      } catch(error) {
+        if(loader.signal.aborted)throw Error('MODEL_LOAD');
+        throw error;
+      } finally {clearTimeout(deadline);}
       const digest = new Uint8Array(await crypto.subtle.digest('SHA-256',buffer));
       if (Array.from(digest,b=>b.toString(16).padStart(2,'0')).join('') !== models[name]) throw Error('MODEL_INTEGRITY');
       return new Uint8Array(buffer);

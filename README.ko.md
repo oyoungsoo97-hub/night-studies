@@ -31,3 +31,5 @@ Portrait Loom은 JPEG, PNG, WebP, GIF, BMP, AVIF를 불러옵니다. HEIC는 해
 ZIP을 풀고 macOS에서 **Start.command**를 열거나, Python 3가 설치된 컴퓨터에서 압축을 푼 폴더로 이동해 `python3 run.py`를 실행하세요. Windows 명령은 `py -3 run.py`입니다. 기본 주소는 `http://127.0.0.1:17473/`이며, 같은 주소와 브라우저를 써야 보관함을 계속 쓸 수 있습니다. 끝내려면 터미널에서 Ctrl+C를 누르세요. 추적 모델과 글꼴은 ZIP에 포함되어 있습니다.
 
 [이미지·모델 출처와 라이선스](CREDITS.md)
+
+[개인정보 및 이용 안내](https://oyoungsoo97-hub.github.io/night-studies/privacy.html) · [oyoungsoo97@gmail.com](mailto:oyoungsoo97@gmail.com)

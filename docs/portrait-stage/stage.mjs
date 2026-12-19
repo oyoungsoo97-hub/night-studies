@@ -1,4 +1,4 @@
-import {detectPortrait,startTracking} from '../tracking.mjs?v=94cb3e1524';
+import {detectPortrait,startTracking} from '../tracking.mjs?v=f8b2e386af';
 import {clamp,resting,faceSignal,relativePose,manualFace,handPoints,retargetHand,manualHand,faceGeometry} from './rig.mjs?v=312b69303f';
 import {makeSurface} from './surface.mjs?v=8758120c1e';
 import {tr} from './strings.mjs?v=e407d86f73';

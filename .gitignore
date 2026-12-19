@@ -1,2 +1,10 @@
 .DS_Store
 __pycache__/
+
+# Local secrets and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx

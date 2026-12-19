@@ -31,3 +31,5 @@ Mit **Projekt speichern** landet deine Arbeit im Projektarchiv dieses Browsers. 
 Entpacke die ZIP-Datei. Öffne unter macOS **Start.command** oder führe mit Python 3 im entpackten Verzeichnis `python3 run.py` aus. Unter Windows lautet der Befehl `py -3 run.py`. Die Standardadresse ist `http://127.0.0.1:17473/`. Mit demselben Browser und derselben Adresse kannst du deine gespeicherten Projekte wieder öffnen. Strg+C im Terminal beendet den Server. Modelle und Schriften sind in der ZIP-Datei enthalten.
 
 [Bildnachweise, Modelle und Lizenzen](CREDITS.md)
+
+[Datenschutz und Nutzung](https://oyoungsoo97-hub.github.io/night-studies/privacy.html) · [oyoungsoo97@gmail.com](mailto:oyoungsoo97@gmail.com)

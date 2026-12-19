@@ -1,4 +1,6 @@
 NightI18n.add({
+  '개인정보 및 이용 안내':['Privacy and use','Datenschutz und Nutzung'],
+  '이메일 문의':['Email support','E-Mail-Kontakt'],
   '카메라로 빛을 지휘하고 사진 속 인물을 움직이는 두 무대. 포스터, 사운드트랙, 사진을 위한 세 편집실.':['Two camera stages for casting light and bringing portraits to life. Three studios for posters, soundtracks and photography.','Zwei Kamerabühnen für Lichtzauber und lebendige Porträts. Drei Werkstätten für Plakate, Tonspuren und Fotografie.'],
   'Night Studies — After Hours 편집실':['Night Studies — After Hours studios','Night Studies — After Hours · Ateliers'],
   '편집실로 이동':['Skip to studios','Zu den Werkstätten springen'],

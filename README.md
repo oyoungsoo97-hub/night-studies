@@ -33,3 +33,5 @@ Both stages export PNGs and can record up to 12 seconds in browsers that support
 Unzip the distribution and open **Start.command** on macOS, or run `python3 run.py` in the extracted folder with Python 3. On Windows, use `py -3 run.py`. The default address is `http://127.0.0.1:17473/`. Use the same address and browser to return to your saved projects. Press Ctrl+C in the terminal to stop. The tracking models and fonts are included in the ZIP.
 
 [Artwork, models and licenses](CREDITS.md)
+
+[Privacy and use](https://oyoungsoo97-hub.github.io/night-studies/privacy.html) · [oyoungsoo97@gmail.com](mailto:oyoungsoo97@gmail.com)
